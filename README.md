@@ -53,3 +53,18 @@ A command-line Rock-Paper-Scissors game with random computer moves and score tra
 ```bash
 python rock_paper_scissors.py
 ```
+
+### 5. Contact Book (`contact_book.py`)
+A Contact Book application built with Tkinter (GUI) and an optional command-line interface (`--cli`).
+
+- Store name, phone number, email, and address
+- Add, view, search (by name or phone), update, and delete contacts
+- Automatic persistence using `contacts.json`
+
+```bash
+# GUI mode
+python contact_book.py
+
+# Command-line mode
+python contact_book.py --cli
+```
