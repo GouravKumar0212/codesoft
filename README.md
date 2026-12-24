@@ -31,3 +31,14 @@ A command-line calculator supporting basic arithmetic operations with input vali
 ```bash
 python calculator.py
 ```
+
+### 3. Password Generator (`password_generator.py`)
+A command-line password generator using Python's `secrets` module for strong randomness.
+
+- Prompts for desired length and complexity (Simple, Medium, Strong, or Custom)
+- Guarantees at least one character from each selected character set
+- Displays the generated password along with a strength rating
+
+```bash
+python password_generator.py
+```
