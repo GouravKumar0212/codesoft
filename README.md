@@ -1,19 +1,33 @@
-# CodSoft — To-Do List Application
+# CodSoft
 
-A Python To-Do List application built with Tkinter (GUI) and an optional command-line interface (`--cli`).
+Python internship projects created with the standard library.
 
-## Features
+## Projects
+
+### 1. To-Do List Application (`todo_list.py`)
+A To-Do List application built with Tkinter (GUI) and an optional command-line interface (`--cli`).
+
 - Create, edit, and delete tasks
 - Set priority (`High`, `Medium`, `Low`), category, and optional due date (`YYYY-MM-DD`)
 - Mark tasks as completed or pending with live progress tracking
 - Search and filter by status and priority
 - Automatic persistence using `tasks.json`
 
-## Usage
 ```bash
 # GUI mode
 python todo_list.py
 
 # Command-line mode
 python todo_list.py --cli
+```
+
+### 2. Simple Calculator (`calculator.py`)
+A command-line calculator supporting basic arithmetic operations with input validation and division-by-zero handling.
+
+- Addition (`+`), Subtraction (`-`), Multiplication (`*`), Division (`/`)
+- Accepts menu numbers (`1`-`4`) or operator symbols (`+`, `-`, `*`, `/`)
+- Loops for repeated calculations
+
+```bash
+python calculator.py
 ```
