@@ -42,3 +42,14 @@ A command-line password generator using Python's `secrets` module for strong ran
 ```bash
 python password_generator.py
 ```
+
+### 4. Rock-Paper-Scissors (`rock_paper_scissors.py`)
+A command-line Rock-Paper-Scissors game with random computer moves and score tracking.
+
+- Accepts full names (`rock`/`paper`/`scissors`), short letters (`r`/`p`/`s`), or numbers (`1`/`2`/`3`)
+- Displays both choices, round outcome (win/lose/tie), and a running scoreboard
+- Supports playing multiple rounds with a final summary on exit
+
+```bash
+python rock_paper_scissors.py
+```
